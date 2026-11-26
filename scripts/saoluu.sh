@@ -30,3 +30,4 @@ fi
 echo ""
 echo "===== DANH SACH FILE SAO LUU ====="
 ls -lh "$BACKUP_DIR"/*.tar.gz 2>/dev/null || echo "Chua co file sao luu"
+echo "Hoan tat qua trinh sao luu."
