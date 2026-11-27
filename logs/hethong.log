@@ -1,13 +1,13 @@
 ========== KIEM TRA HE THONG ==========
 Ten nguoi dung: quocviet
 Ten may tinh: MSI-KATANA-15
-Ngay gio hien tai: Thu Nov 26 02:07:14 UTC 2026
+Ngay gio hien tai: Fri Nov 27 05:18:40 UTC 2026
 Phien ban Linux Kernel:
 6.18.58.1-microsoft-standard-WSL2
 
 ========== DUNG LUONG RAM ==========
                total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       538Mi       6.6Gi       4.1Mi       641Mi       7.1Gi
+Mem:           7.6Gi       526Mi       6.6Gi       4.1Mi       654Mi       7.1Gi
 Swap:          2.0Gi          0B       2.0Gi
 
 ========== DUNG LUONG O DIA ==========
@@ -15,72 +15,29 @@ Filesystem      Size  Used Avail Use% Mounted on
 none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
 /dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
 none            3.9G  4.0K  3.9G   1% /mnt/wsl
-drivers         783G  120G  664G  16% /usr/lib/wsl/drivers
-/dev/sdd       1007G  1.5G  955G   1% /
+drivers         783G  135G  649G  18% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
 none            3.9G   36K  3.9G   1% /mnt/wslg
 none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
 rootfs          3.9G  3.4M  3.9G   1% /init
-none            3.9G  544K  3.9G   1% /run
+none            3.9G  540K  3.9G   1% /run
 none            3.9G     0  3.9G   0% /run/lock
 none            3.9G     0  3.9G   0% /run/shm
 none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
 none            3.9G   80K  3.9G   1% /mnt/wslg/doc
-C:\             783G  120G  664G  16% /mnt/c
+C:\             783G  135G  649G  18% /mnt/c
 D:\             150G   38G  113G  26% /mnt/d
 tmpfs           783M   20K  783M   1% /run/user/1000
 
 ========== KIEM TRA MANG ==========
-PING google.com.vn (142.250.197.99) 56(84) bytes of data.
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=1 ttl=114 time=25.2 ms
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=2 ttl=114 time=25.5 ms
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=3 ttl=114 time=26.0 ms
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=4 ttl=114 time=25.8 ms
+PING google.com.vn (142.250.197.227) 56(84) bytes of data.
+64 bytes from nchkga-ao-in-f3.1e100.net (142.250.197.227): icmp_seq=1 ttl=116 time=44.2 ms
+64 bytes from nchkga-ao-in-f3.1e100.net (142.250.197.227): icmp_seq=2 ttl=116 time=40.5 ms
+64 bytes from nchkga-ao-in-f3.1e100.net (142.250.197.227): icmp_seq=3 ttl=116 time=38.0 ms
+64 bytes from nchkga-ao-in-f3.1e100.net (142.250.197.227): icmp_seq=4 ttl=116 time=35.8 ms
 
 --- google.com.vn ping statistics ---
-4 packets transmitted, 4 received, 0% packet loss, time 3267ms
-rtt min/avg/max/mdev = 25.151/25.588/25.963/0.309 ms
-Co ket noi mang
-====================================
-========== KIEM TRA HE THONG ==========
-Ten nguoi dung: quocviet
-Ten may tinh: MSI-KATANA-15
-Ngay gio hien tai: Thu Nov 26 02:10:25 UTC 2026
-Phien ban Linux Kernel:
-6.18.58.1-microsoft-standard-WSL2
-
-========== DUNG LUONG RAM ==========
-               total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       542Mi       6.6Gi       4.1Mi       641Mi       7.1Gi
-Swap:          2.0Gi          0B       2.0Gi
-
-========== DUNG LUONG O DIA ==========
-Filesystem      Size  Used Avail Use% Mounted on
-none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
-/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
-none            3.9G  4.0K  3.9G   1% /mnt/wsl
-drivers         783G  120G  664G  16% /usr/lib/wsl/drivers
-/dev/sdd       1007G  1.5G  955G   1% /
-none            3.9G   36K  3.9G   1% /mnt/wslg
-none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
-rootfs          3.9G  3.4M  3.9G   1% /init
-none            3.9G  544K  3.9G   1% /run
-none            3.9G     0  3.9G   0% /run/lock
-none            3.9G     0  3.9G   0% /run/shm
-none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
-none            3.9G   80K  3.9G   1% /mnt/wslg/doc
-C:\             783G  120G  664G  16% /mnt/c
-D:\             150G   38G  113G  26% /mnt/d
-tmpfs           783M   20K  783M   1% /run/user/1000
-
-========== KIEM TRA MANG ==========
-PING google.com.vn (142.250.197.99) 56(84) bytes of data.
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=1 ttl=114 time=26.9 ms
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=2 ttl=114 time=102 ms
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=3 ttl=114 time=25.3 ms
-64 bytes from nchkga-ai-in-f3.1e100.net (142.250.197.99): icmp_seq=4 ttl=114 time=25.9 ms
-
---- google.com.vn ping statistics ---
-4 packets transmitted, 4 received, 0% packet loss, time 3260ms
-rtt min/avg/max/mdev = 25.258/45.139/102.434/33.084 ms
+4 packets transmitted, 4 received, 0% packet loss, time 3005ms
+rtt min/avg/max/mdev = 35.751/39.581/44.153/3.122 ms
 Co ket noi mang
 ====================================
