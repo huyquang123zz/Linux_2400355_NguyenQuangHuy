@@ -4,6 +4,7 @@ BASE_DIR="$HOME/MSSV_HoTen_Linux"
 DATA_DIR="$BASE_DIR/data"
 BACKUP_DIR="$BASE_DIR/backup"
 LOG_FILE="$BASE_DIR/logs/backup.log"
+mkdir -p "$BACKUP_DIR" "$BASE_DIR/logs"
 
 # Kiem tra thu muc data
 if [ ! -d "$DATA_DIR" ]; then
